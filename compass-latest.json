@@ -1,11 +1,11 @@
 {
-  "version": "0.0.26",
+  "version": "0.0.27",
   "notes": "See CHANGELOG.md",
-  "pub_date": "2026-11-30T13:08:56Z",
+  "pub_date": "2026-11-30T17:05:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/save-your-brain-co/tiny-dev-app-releases/releases/download/compass-v0.0.26/compass-0.0.26.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ0dMU3g4YkVsWUVPbk95VTcyWU5NNjIvSU95aTduSDhreUNYOFI4aHdjck0wWEc4SDBIditoc2F2R29YQWUyVGg4ektOWE12MER4TWlROFB4VVR0QXBMU091Q2doemdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0MDk3CWZpbGU6Y29tcGFzcy5hcHAudGFyLmd6CXZlcnNpb246MC4wLjI2CjR1MVBrd3VBVWRSVUlQVitxcU9YTUlGWkJhL2puU0l2eHJ4aExvSjNsZnhzSUo3RXRvbGZ5MitjeWxDQWJob1JwRENhVmlZNW1XMkpoT2lqUmhKY0JnPT0K"
+      "url": "https://github.com/save-your-brain-co/tiny-dev-app-releases/releases/download/compass-v0.0.27/compass-0.0.27.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ0dMU3g4YkVsWUo0K3c5Y2hWU2s5TldEaDVmWElUQnVlMmlhU2MydzJHMXRUOFFwMjZsNVY5R3JvY3JWWlJRNFVmQ0JYM1JmaUM0K0hZdUc5NTl5NmtIMTRaa2VMNFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjU0CWZpbGU6Y29tcGFzcy5hcHAudGFyLmd6CXZlcnNpb246MC4wLjI3Ck1EVDI4bnZHOEdJYTk4Z1pvSmN1aE1sSU55MkNLNVphUUY4M3dDYU1vL2VxeU55UkVrM3V6SUNlTUt0NmFjUE8yaUtvdEsrcnFxaGp6clJvdnM4Q0RRPT0K"
     }
   }
 }
