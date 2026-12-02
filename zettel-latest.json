@@ -1,11 +1,11 @@
 {
   "version": "0.0.18",
   "notes": "See CHANGELOG.md",
-  "pub_date": "2026-12-02T00:12:06Z",
+  "pub_date": "2026-12-02T00:14:37Z",
   "platforms": {
     "darwin-aarch64": {
       "url": "https://github.com/save-your-brain-co/tiny-dev-app-releases/releases/download/zettel-v0.0.18/zettel-0.0.18.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMkFGQ1MxdWk3a21oY0NnZ3RscmsxNU00RkF0YVpGM3FmQjhmR1c2WlRGQWtTdHlUeHBlNWQ4bVptamdJUU1MVUpCL24rUDdpd0M0RmplWFkrbWpSclRRRXIwT1ZiNGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwMjkxCWZpbGU6emV0dGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMTgKNm50b2xBY1NPY2hBVlpxWWt0YmhkSXFmRW55aUJjZEYxK2tKbllCbTZCRUdVM1owMUJMZmJTVTFEdlA4dlNueW1CTUd2ZFE0eENtaGVwSHAraEpBQ3c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMkFGQ1MxdWk3a2dNMjg3Tjlzcmo5MnNXcXh3UGJaMFg0dG44b1ZLRUZHc2R2WWczK2dzREZxRXY5aXRTdks4a1JQbnRGa3JoUDZjUHNBQmhEbHk2blgxNHkwSHE1TFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNDQ4CWZpbGU6emV0dGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMTgKK1IxeFF1MVVtSHdCMWpQeVNkYkNTS2Q1Z0dFS2kxNVZxbkV6WHZqUjdNZUQ4TkNRM3FxMzFCZncxVGFZQSs3NVJkU1VzUCtQRFBQTXZ1WnkxaldhQmc9PQo="
     }
   }
 }
