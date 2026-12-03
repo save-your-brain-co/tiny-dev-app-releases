@@ -1,11 +1,11 @@
 {
-  "version": "0.0.30",
+  "version": "0.0.31",
   "notes": "See CHANGELOG.md",
-  "pub_date": "2026-12-03T21:50:24Z",
+  "pub_date": "2026-12-03T22:01:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/save-your-brain-co/tiny-dev-app-releases/releases/download/zettel-v0.0.30/zettel-0.0.30.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMkFGQ1MxdWk3a25Zd09GZFNIcWZCZzJ1dXllK0VyOERJUXFDRkhNdE9Banl6VDFLWnhsWkxRTzlxeTQzZmw3QTRrZFhLbzlIQ3F5TW9kMm5MdkE4T2xKaU4wK1B0Y1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM0NjAwCWZpbGU6emV0dGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMzAKNjVPY3JWNVd6RDE5Q2ovbWVUSWU1RmtlMEZzaC9obXdiVXpHZXVONE1NcmhVaFQrN3NKWldKdmJFU0FUZHVBbnpDT2FoY2hwMHZRQ2tsWm1KYmg3Q0E9PQo="
+      "url": "https://github.com/save-your-brain-co/tiny-dev-app-releases/releases/download/zettel-v0.0.31/zettel-0.0.31.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMkFGQ1MxdWk3a2xKOG14a3JxemtKdW1udGtyeVk4MHlOdjRMbFFJd2QvaGliaHNDZ2prd1MzakhIeHNOall2Mys2MXFmMVp1bUREZ1k4NlRIa1l6OU4vdmcrYSs3UWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1Mjc4CWZpbGU6emV0dGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjAuMzEKMUZFUkxFTjJDVHlJRjUzTkNPK0w1UUo4WkpuL3ZXcGE1bU1JV1d3d0VWcEtLTDNtVm84S3l3aCtkdXkrNDhoNkxaZDNDeU41dUVpbkJSb1lsSE5LQ0E9PQo="
     }
   }
 }
